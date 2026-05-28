@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\frmconsultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmconsultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|c:\\users\\dell\\desktop\\sistema de convalidaci\u00F3n de notas y cursos - version 1\\frmgestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmgestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\frmgestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmgestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\frmbusqueda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmbusqueda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\clases\\datossistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:clases\\datossistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\frmbusqueda.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmbusqueda.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\frmgestion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmgestion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\frmgraficos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBA92656-B4B3-47E0-B20E-B6589136C075}|Sistema de Convalidaci\u00F3n de Notas y Cursos.csproj|solutionrelative:frmgraficos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmGestion.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGestion.cs",
+              "RelativeDocumentMoniker": "FrmGestion.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGestion.cs",
+              "RelativeToolTip": "FrmGestion.cs",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T03:16:03.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmGestion.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGestion.Designer.cs",
+              "RelativeDocumentMoniker": "FrmGestion.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGestion.Designer.cs",
+              "RelativeToolTip": "FrmGestion.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:21:38.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmConsultas.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmConsultas.Designer.cs",
+              "RelativeDocumentMoniker": "FrmConsultas.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmConsultas.Designer.cs",
+              "RelativeToolTip": "FrmConsultas.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwNgCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:19:09.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmBusqueda.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmBusqueda.Designer.cs",
+              "RelativeDocumentMoniker": "FrmBusqueda.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmBusqueda.Designer.cs",
+              "RelativeToolTip": "FrmBusqueda.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:56:12.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatosSistema.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Clases\\DatosSistema.cs",
+              "RelativeDocumentMoniker": "Clases\\DatosSistema.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Clases\\DatosSistema.cs",
+              "RelativeToolTip": "Clases\\DatosSistema.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAgwAgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:49:20.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8DAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:44:11.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmBusqueda.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmBusqueda.cs",
+              "RelativeDocumentMoniker": "FrmBusqueda.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmBusqueda.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmBusqueda.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:43:03.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmGestion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGestion.cs",
+              "RelativeDocumentMoniker": "FrmGestion.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGestion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmGestion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:42:55.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmConsultas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmConsultas.cs",
+              "RelativeDocumentMoniker": "FrmConsultas.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmConsultas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmConsultas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:42:42.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAIQBAAAAAAAAAAAkwKkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:33:41.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmGraficos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGraficos.cs",
+              "RelativeDocumentMoniker": "FrmGraficos.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\FrmGraficos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmGraficos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:32:33.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Sistema de Convalidaci\u00F3n de Notas y Cursos - VERSION 1\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:31:25.763Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

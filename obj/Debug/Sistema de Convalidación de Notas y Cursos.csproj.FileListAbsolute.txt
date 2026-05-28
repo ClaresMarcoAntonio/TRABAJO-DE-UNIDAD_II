@@ -1,0 +1,54 @@
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\bin\Debug\Sistema de Convalidación de Notas y Cursos.exe.config
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\bin\Debug\Sistema de Convalidación de Notas y Cursos.exe
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\bin\Debug\Sistema de Convalidación de Notas y Cursos.pdb
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.Form1.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.Properties.Resources.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema de Convalidación de Notas y Cursos.exe
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema de Convalidación de Notas y Cursos.pdb
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema de Convalidación de Notas y Cursos.exe.config
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGestion.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmBusqueda.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmConsultas.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\bin\Debug\aa\Sistema de Convalidación de Notas y Cursos.resources.dll
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGraficos.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGraficos.aa.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos\obj\Debug\aa\Sistema de Convalidación de Notas y Cursos.resources.dll
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\bin\Debug\Sistema de Convalidación de Notas y Cursos.exe.config
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\bin\Debug\Sistema de Convalidación de Notas y Cursos.exe
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\bin\Debug\Sistema de Convalidación de Notas y Cursos.pdb
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\bin\Debug\aa\Sistema de Convalidación de Notas y Cursos.resources.dll
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema de Convalidación de Notas y Cursos.exe.config
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.Form1.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmBusqueda.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmConsultas.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGestion.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGraficos.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.Properties.Resources.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGraficos.aa.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\aa\Sistema de Convalidación de Notas y Cursos.resources.dll
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema de Convalidación de Notas y Cursos.exe
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - copia\obj\Debug\Sistema de Convalidación de Notas y Cursos.pdb
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\bin\Debug\Sistema de Convalidación de Notas y Cursos.exe.config
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\bin\Debug\Sistema de Convalidación de Notas y Cursos.exe
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\bin\Debug\Sistema de Convalidación de Notas y Cursos.pdb
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\bin\Debug\aa\Sistema de Convalidación de Notas y Cursos.resources.dll
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema de Convalidación de Notas y Cursos.exe.config
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.Form1.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmBusqueda.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmConsultas.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGestion.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGraficos.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.Properties.Resources.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema_de_Convalidación_de_Notas_y_Cursos.FrmGraficos.aa.resources
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema de Convalidación de Notas y Cursos.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\aa\Sistema de Convalidación de Notas y Cursos.resources.dll
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema de Convalidación de Notas y Cursos.exe
+C:\Users\DELL\Desktop\Sistema de Convalidación de Notas y Cursos - VERSION 1\obj\Debug\Sistema de Convalidación de Notas y Cursos.pdb
